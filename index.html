@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STRUCTURA for ASD · free tools for AutoCAD Structural Detailing 2015</title>
-<meta name="description" content="Thirteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, viewports and more. Updates itself.">
+<meta name="description" content="Fourteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, purge block, viewports and more. Updates itself.">
 <meta property="og:title" content="STRUCTURA for ASD">
-<meta property="og:description" content="Thirteen tools for AutoCAD Structural Detailing 2015.">
+<meta property="og:description" content="Fourteen tools for AutoCAD Structural Detailing 2015.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b0c10">
 
@@ -243,6 +243,17 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .lib{background:#0A66C2;border-color:#0A66C2}
 .lib:hover{background:#0a5cb0}
 
+/* purge block demo */
+@keyframes pgOut{0%,30%{opacity:1;transform:none;max-height:44px;margin-bottom:8px}38%{opacity:1;background:#f4526b22;border-color:#f4526b66}50%{opacity:0;transform:translateX(30px);max-height:44px;margin-bottom:8px}58%,90%{opacity:0;max-height:0;margin-bottom:0;padding-top:0;padding-bottom:0;border-width:0}100%{opacity:1;max-height:44px;margin-bottom:8px}}
+@keyframes pgTick{0%,12%{background:transparent}18%,90%{background:#38BDF8}100%{background:transparent}}
+@keyframes pgMsg{0%,55%{opacity:0}62%,90%{opacity:1}100%{opacity:0}}
+.pgd .row{display:flex;align-items:center;gap:10px;background:#0b0c10;border:1px solid #ffffff10;border-radius:10px;padding:9px 12px;margin-bottom:8px;max-height:44px;overflow:hidden;font-size:13.5px}
+.pgd .row .ck{width:14px;height:14px;border-radius:4px;border:1.5px solid #38BDF8;flex:none}
+.pgd .row.u .ck{animation:pgTick 7s ease infinite}
+.pgd .row.u{animation:pgOut 7s ease infinite}
+.pgd .chip{margin-left:auto;font-size:11.5px;border-radius:999px;padding:2px 9px}
+.pgd .msg{animation:pgMsg 7s ease infinite}
+@media (prefers-reduced-motion:reduce){.pgd .row.u,.pgd .row.u .ck,.pgd .msg{animation:none}}
 /* beam section demo */
 @keyframes bsDraw{0%{stroke-dashoffset:1;opacity:1}14%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
 @keyframes bsStir{0%,14%{stroke-dashoffset:1;opacity:1}30%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
@@ -512,9 +523,9 @@ input,textarea{cursor:text}
 
   <section class="w split" id="top" style="padding-top:70px;padding-bottom:110px">
     <div>
-      <span class="tag" style="background:#a78bfa22;color:#c4b5fd">v1.9.43 · Free edition: 6 tools</span>
+      <span class="tag" style="background:#a78bfa22;color:#c4b5fd">v1.9.50 · Free edition: 6 tools</span>
       <h1 class="big heroh" style="font-size:84px;line-height:1.03;letter-spacing:-2.5px;margin:24px 0 22px;font-weight:800">Draw the bar.<br><span class="sw" aria-hidden="true"></span><span class="sr">Split it, join it, splice it, stretch it, print it.</span><br><span style="color:#8a8f98;white-space:nowrap">Skip the <span style="color:#a78bfa">clicks.</span></span></h1>
-      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Thirteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
+      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Fourteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="pill" data-act="goDl">Download for Windows</button><a class="pill2" href="#tour">See the tools</a></div>
     </div>
     <div class="heroart" style="position:relative;height:520px">
@@ -549,7 +560,7 @@ input,textarea{cursor:text}
   </section>
 
     <section class="w" id="tour" style="padding-top:110px;padding-bottom:30px">
-    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Thirteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
+    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Fourteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
     <p style="color:#9ba0aa;font-size:17px;margin:0 0 30px">This is the STRUCTURA tab you get in ASD. Click a tool to see what it does.</p>
     <div class="ribbon reveal">
       <div class="rtabs"><span>ASD - Reinforcement</span><span>ASD - Structure Elements</span><span>Home</span><span>Insert</span><span>Annotate</span><span>View</span><span>Output</span><span class="on">STRUCTURA</span></div>
@@ -579,6 +590,8 @@ input,textarea{cursor:text}
         <a class="rbtn" href="#t-beam"><span class="new">NEW</span><span class="ic" style="background:#A3E635;--g:#A3E63555"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b0c10" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v5h-5.5v11h-7V9H3z"></path><circle cx="10.6" cy="17.4" r=".9" fill="#0b0c10"></circle><circle cx="13.4" cy="17.4" r=".9" fill="#0b0c10"></circle></svg></span><span class="nm">Beam<br>Section</span></a>
         <span class="rsep"></span>
         <a class="rbtn" href="#t-col"><span class="new">NEW</span><span class="ic" style="background:#D946EF;--g:#D946EF55"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"></rect><rect x="6.8" y="6.8" width="10.4" height="10.4" rx="1.2" stroke-width="1.2"></rect><g fill="#fff" stroke="none"><circle cx="8.6" cy="8.6" r="1.3"></circle><circle cx="15.4" cy="8.6" r="1.3"></circle><circle cx="8.6" cy="15.4" r="1.3"></circle><circle cx="15.4" cy="15.4" r="1.3"></circle><circle cx="12" cy="8.6" r="1.1"></circle><circle cx="12" cy="15.4" r="1.1"></circle></g></svg></span><span class="nm">Column<br>Section</span></a>
+        <span class="rsep"></span>
+        <a class="rbtn" href="#t-purge"><span class="new">NEW</span><span class="ic" style="background:#38BDF8;--g:#38BDF855"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#04182A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M6.5 12l1 8.5h9l1-8.5"></path><path d="M10.5 15v3M13.5 15v3"></path><rect x="9" y="2.5" width="6" height="5" rx="1"></rect><path d="M12 7.5v2.5M10.6 8.8 12 10.2l1.4-1.4"></path></svg></span><span class="nm">Purge<br>Block</span></a>
         
       </div>
     </div>
@@ -781,8 +794,8 @@ input,textarea{cursor:text}
       <div>
         <span class="tag" style="background:#a78bfa22;color:#c4b5fd">Bar Editor · new</span>
         <h3 style="font-size:46px;line-height:1.06;letter-spacing:-1.4px;margin:18px 0 16px;font-weight:800">Edit bars<br><span style="color:#8a8f98">the way ASD <span style="color:#a78bfa">can't.</span></span></h3>
-        <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0 0 22px">Join, split, extend and stretch ASD bars from one floating toolbar that stays open while you pick. Try each one in the preview.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Join two bars</span><span class="fact">Split at a line</span><span class="fact">Extend to a line</span><span class="fact">Stretch ends</span></div>
+        <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0 0 22px">Join, split, extend and stretch ASD bars from one floating toolbar that stays open while you pick. New: crank a bar at a line and sketch a new bar by clicks, picked lines or an offset. Try each one in the preview.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Join two bars</span><span class="fact">Split at a line</span><span class="fact">Extend to a line</span><span class="fact">Stretch ends</span><span class="fact">Crank</span><span class="fact">Sketch bar</span></div>
       </div>
       <div class="demo" id="barDemo" data-mode="join">
         <div class="modes" role="tablist" aria-label="Bar Editor tools"><button class="on" data-bm="join">Join</button><button data-bm="split">Split</button><button data-bm="extend">Extend</button><button data-bm="stretch">Stretch</button></div>
@@ -928,6 +941,19 @@ input,textarea{cursor:text}
         </svg>
       </div>
     </div>
+    <div class="tour rev reveal" id="t-purge">
+      <div>
+        <span class="tag" style="background:#38BDF822;color:#BAE6FD">Purge Block · new</span>
+        <h3 style="font-size:46px;line-height:1.06;letter-spacing:-1.4px;margin:18px 0 16px;font-weight:800">Every block.<br><span style="color:#8a8f98">One clean <span style="color:#38BDF8">list.</span></span></h3>
+        <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0 0 22px">See every block in the drawing with a preview. Search, rename, find and replace names, open one in the block editor, or tick the unused ones and purge them in one click. ASD's own blocks stay protected, and one Undo brings everything back.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Preview each block</span><span class="fact">Rename · Find &amp; Replace</span><span class="fact">ASD blocks protected</span></div>
+      </div>
+      <div class="demo pgd" style="padding:22px;display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px"><div style="flex:1;background:#0b0c10;border:1px solid #ffffff14;border-radius:10px;padding:8px 12px;color:#8a8f98;font-size:13px">Search blocks…</div><span style="font-size:12px;color:#BAE6FD;background:#38BDF822;border-radius:999px;padding:4px 10px">Unused 4</span></div>
+        <div style="flex:1;overflow:hidden"><div class="row u"><span class="ck"></span><span class="mono" style="color:#e6e6ef">Door_900</span><span class="chip" style="background:#f4526b22;color:#fda4af">Unused</span></div><div class="row"><span class="ck"></span><span class="mono" style="color:#e6e6ef">TITLE_A1</span><span class="chip" style="background:#34d39922;color:#6ee7b7">In use · 12</span></div><div class="row u"><span class="ck"></span><span class="mono" style="color:#e6e6ef">Old_logo</span><span class="chip" style="background:#f4526b22;color:#fda4af">Unused</span></div><div class="row"><span class="ck"></span><span class="mono" style="color:#e6e6ef">Grid bubble</span><span class="chip" style="background:#34d39922;color:#6ee7b7">In use · 12</span></div><div class="row u"><span class="ck"></span><span class="mono" style="color:#e6e6ef">Section mark 2</span><span class="chip" style="background:#f4526b22;color:#fda4af">Unused</span></div><div class="row u"><span class="ck"></span><span class="mono" style="color:#e6e6ef">NorthArrow_old</span><span class="chip" style="background:#f4526b22;color:#fda4af">Unused</span></div><div class="row"><span class="ck"></span><span class="mono" style="color:#e6e6ef">Level tag</span><span class="chip" style="background:#34d39922;color:#6ee7b7">In use · 12</span></div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px"><span class="msg" style="color:#6ee7b7;font-size:13.5px;font-weight:600">4 blocks purged · one Undo</span><span style="background:#38BDF8;color:#04182A;font-weight:700;font-size:13.5px;border-radius:10px;padding:9px 16px">Purge ticked</span></div>
+      </div>
+    </div>
 
   </div>
 
@@ -938,7 +964,7 @@ input,textarea{cursor:text}
       <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0">While ASD is open, STRUCTURA checks for a new version every 30 minutes, rings the bell, shows what changed, and installs it the next time you close ASD. Your shortcuts and activation stay.</p>
     </div>
     <div class="panel reveal" style="padding:28px">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:700;font-size:19px">Update available <span style="font-size:12px;color:#8a8f98;font-weight:500">· example, try it</span></span><span class="mono tag" style="background:#a78bfa22;color:#c4b5fd">1.9.43 → 1.9.44</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:700;font-size:19px">Update available <span style="font-size:12px;color:#8a8f98;font-weight:500">· example, try it</span></span><span class="mono tag" style="background:#a78bfa22;color:#c4b5fd">1.9.50 → 1.9.51</span></div>
       <ul style="color:#9ba0aa;line-height:1.9;padding-left:18px;margin:14px 0 22px"><li>New tools and fixes, listed here</li><li>One click to install</li></ul>
       <div data-if="uIdle" hidden><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="pill" data-act="startUp">Update now</button><button class="pill2" data-act="later">Later</button></div></div>
       <div data-if="uBusy" hidden><div style="font-size:14px;margin-bottom:10px">Downloading update… <span data-t="up">0</span>%</div><div style="height:10px;border-radius:999px;background:#0b0c10;overflow:hidden"><div style="height:10px;border-radius:999px;background:#a78bfa;width:0%" data-w="up"></div></div></div>
@@ -981,7 +1007,7 @@ input,textarea{cursor:text}
       <div class="pnote"></div>
       <div class="pegp" hidden></div>
       <div class="psep"></div>
-      <ul><li class="pplus"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Everything in Free</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Distribution Dots</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Viewport Automation</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Bar Editor</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Description Style</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Splice Maker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Beam Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Column Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Every new tool and update that comes next<span class="pnw">INCLUDED</span></span></li></ul>
+      <ul><li class="pplus"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Everything in Free</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Distribution Dots</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Viewport Automation</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Bar Editor</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Description Style</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Splice Maker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Beam Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Column Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Purge Block</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Every new tool and update that comes next<span class="pnw">INCLUDED</span></span></li></ul>
       <button class="pbtn pv sb" type="button" data-order="p">Get Pro<i class="sx s1"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s2"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s3"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s4"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s5"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s6"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i></button>
     </article>
     <article class="pcard pq" data-k="q">
@@ -994,7 +1020,7 @@ input,textarea{cursor:text}
       <div class="pnote"></div>
       <div class="pegp" hidden></div>
       <div class="psep"></div>
-      <ul><li class="pplus"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Everything in Free</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Distribution Dots</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Viewport Automation</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Bar Editor</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Description Style</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Splice Maker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Beam Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Column Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Every new tool and update that comes next<span class="pnw">INCLUDED</span></span></li></ul>
+      <ul><li class="pplus"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Everything in Free</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Distribution Dots</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Viewport Automation</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Bar Editor</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Description Style</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Splice Maker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Beam Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Column Section</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Purge Block</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4526b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Every new tool and update that comes next<span class="pnw">INCLUDED</span></span></li></ul>
       <button class="pbtn pc sb" type="button" data-order="q">Get 3 months<i class="sx s1"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s2"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s3"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s4"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s5"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i><i class="sx s6"><svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08-184.06,378.41-392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93-210.06 184.09-378.37 392.05-407.74-207.98-29.38-371.16-197.69-392.06-407.78z"></path></svg></i></button>
     </article>
   </div>
@@ -1008,10 +1034,10 @@ input,textarea{cursor:text}
     <h2 class="reveal" style="font-size:52px;line-height:1.06;letter-spacing:-1.5px;margin:0 0 14px;font-weight:800">What's new.<br><span style="color:#8a8f98">Pro gets it <span style="color:#a78bfa">by itself.</span></span></h2>
     <p style="color:#9ba0aa;font-size:17px;margin:0 0 28px">The latest releases. Pro users get every new version automatically inside ASD.</p>
     <div style="display:flex;flex-direction:column;gap:10px">
-      <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.43<span class="tag" style="background:#34d39922;color:#6ee7b7;margin-left:8px">Latest</span></span><span class="vd" style="color:#8a8f98;font-size:14px">24 Nov 2026</span><span class="vn" style="color:#c9ccd6">Beam and Column Section: insert picks the point straight in the drawing; circular columns use ASD's own circular tie</span></div>
+      <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.50<span class="tag" style="background:#34d39922;color:#6ee7b7;margin-left:8px">Latest</span></span><span class="vd" style="color:#8a8f98;font-size:14px">28 Nov 2026</span><span class="vn" style="color:#c9ccd6">New Purge Block tool, Crank and Sketch bar in Bar Editor, ribbon fits small screens</span></div>
+      <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.43</span><span class="vd" style="color:#8a8f98;font-size:14px">24 Nov 2026</span><span class="vn" style="color:#c9ccd6">Beam and Column Section: insert picks the point straight in the drawing; circular columns use ASD's own circular tie</span></div>
       <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.42</span><span class="vd" style="color:#8a8f98;font-size:14px">23 Nov 2026</span><span class="vn" style="color:#c9ccd6">New Pro tool: Column Section. Rect, square or circle columns with ties drawn as real ASD bars</span></div>
       <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.38</span><span class="vd" style="color:#8a8f98;font-size:14px">22 Nov 2026</span><span class="vn" style="color:#c9ccd6">New Pro tool: Beam Section. Type the beam, get the full cross-section drawn with real ASD stirrups</span></div>
-      <div class="vrow"><span class="mono" style="color:#c4b5fd;font-weight:700">v1.9.37</span><span class="vd" style="color:#8a8f98;font-size:14px">21 Nov 2026</span><span class="vn" style="color:#c9ccd6">Free edition (6 tools). Pro: name, Gmail and plan stay in sync with your account</span></div>
     </div>
   </section>
 
@@ -1055,7 +1081,7 @@ input,textarea{cursor:text}
       <div class="panel mbox" style="width:460px;max-width:100%;padding:30px;background:#15161d;box-sizing:border-box">
         <div data-if="dlBusy" hidden>
           <div style="font-size:22px;font-weight:700">Downloading…</div>
-          <div class="mono" style="font-size:13px;color:#9ba0aa;margin:8px 0 20px">STRUCTURA-ASD-Free-Setup-v1.9.42.zip</div>
+          <div class="mono" style="font-size:13px;color:#9ba0aa;margin:8px 0 20px">STRUCTURA-ASD-Free-Setup-v1.9.50.zip</div>
           <div style="height:10px;border-radius:999px;background:#0b0c10;overflow:hidden"><div style="height:10px;border-radius:999px;background:#a78bfa;width:0%" data-w="pct"></div></div>
           <div style="font-size:13px;color:#9ba0aa;margin-top:10px"><span data-t="pct">0</span>%</div>
         </div>
@@ -1066,7 +1092,7 @@ input,textarea{cursor:text}
             <li>Run Setup. Windows warning? <b>More info</b> then <b>Run anyway</b>.</li>
             <li>Open ASD. The STRUCTURA tab is on the ribbon.</li>
           </ol>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="pill" data-act="closeDl">Got it</button><a href="downloads/STRUCTURA-ASD-Free-Setup-v1.9.42.zip" style="font-size:14px">Didn't start? Click here</a></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="pill" data-act="closeDl">Got it</button><a href="downloads/STRUCTURA-ASD-Free-Setup-v1.9.50.zip" style="font-size:14px">Didn't start? Click here</a></div>
         </div>
       </div>
     </div>
@@ -1074,7 +1100,7 @@ input,textarea{cursor:text}
 </div>
 <script>
 (function(){
-var DL='downloads/STRUCTURA-ASD-Free-Setup-v1.9.42.zip';
+var DL='downloads/STRUCTURA-ASD-Free-Setup-v1.9.50.zip';
 var S={dl:0,pct:0,u:0,up:0},t,t3;
 function show(){
  var m={dlOpen:S.dl>0,dlBusy:S.dl===1,dlDone:S.dl===2,uIdle:S.u===0,uBusy:S.u===1,uDone:S.u===2,uLater:S.u===3};

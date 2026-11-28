@@ -1,11 +1,11 @@
 {
-  "version": "1.9.43",
-  "released": "2026-11-24",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.43.zip",
-  "sha256": "18e3af7f47b432c49b56f58df4ad35c52434afba200a229f301224920263775b",
+  "version": "1.9.50",
+  "released": "2026-11-28",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.50.zip",
+  "sha256": "1664e3bad9b59ebe3916db0e3d92bfc1783e950f0c2c962293519a4fec0d5e89",
   "notes": [
-    "New tool: Column Section. Rectangle, square or circle columns with the outer tie and inner ties drawn as real ASD bars, with counts, descriptions, dimensions and a column mark, checked against ECP 203.",
-    "Beam Section and Column Section: INSERT IN DRAWING now hides the window and lets you pick the point in the drawing directly.",
-    "Circular columns use ASD's own circular tie with proper hooks. New white ribbon icons for Beam and Column Section."
+    "New tool: Purge Block. See every block with a preview, search, rename, find and replace names, edit, and purge unused blocks in one click. ASD blocks stay protected; one Undo restores all.",
+    "Bar Editor: new Crank and Sketch bar (draw by clicks, picked lines or offset, with Ortho/Polar).",
+    "The STRUCTURA ribbon now shrinks to fit small screens, and the installer shows tools in two columns."
   ]
 }

@@ -23,7 +23,7 @@
 
 **STRUCTURA** is a free add-in for **Autodesk AutoCAD Structural Detailing 2015 (ASD)**, the program structural engineers use for reinforcement shop drawings and bar bending schedules.
 
-ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. STRUCTURA adds **one ribbon tab with thirteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
+ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. STRUCTURA adds **one ribbon tab with fourteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
 
 <p align="center"><img src="assets/ribbon.svg" alt="The STRUCTURA ribbon tab inside ASD" width="100%"></p>
 
@@ -41,11 +41,12 @@ ASD has not been updated since 2015, and many everyday jobs in it still take doz
 | <img src="assets/icons/em.svg" width="40"> | **Super Element Manager** | Name a detail, set how many there are, window-select its bars. Every position appears with its count and diameter, and Save writes it into ASD's own Element Manager. |
 | <img src="assets/icons/dots.svg" width="40"> | **Distribution Dots** | Select bars with a crossing window, pick the distribution dimension, type the dot size. A clean donut lands on every crossing. |
 | <img src="assets/icons/vp.svg" width="40"> | **Viewport Automation** `NEW` | Keep saved views in folders, each with its scale. Drag one onto a layout and a viewport is created at the right scale, zoomed and locked. |
-| <img src="assets/icons/bar.svg" width="40"> | **Bar Editor** `NEW` | Join, split, extend and stretch real ASD bars from one floating toolbar, keeping bends and hooks. ASD can't do this on its own. |
+| <img src="assets/icons/bar.svg" width="40"> | **Bar Editor** `NEW` | Join, split, extend, stretch and crank real ASD bars, or sketch a new one, from one floating toolbar, keeping bends and hooks. ASD can't do this on its own. |
 | <img src="assets/icons/desc.svg" width="40"> | **Description Style** `NEW` | Edit ASD's reinforcement description styles in a live preview: click any part of the label, move it, add brackets, switch to two lines. |
 | <img src="assets/icons/splice.svg" width="40"> | **Splice Maker** `NEW` | Bar longer than stock? Splits it into separate real ASD bars that overlap by the lap (60Ø or mm): equal, at the middle, full stock or your own lengths, touching or offset. Each piece gets its own description and lap dimension, in one undo. |
 | <img src="assets/icons/beam.svg" width="40"> | **Beam Section** `NEW` | Type the beam (Rect, L or T with slab) and its steel. Draws the concrete, real ASD stirrups, donut bars in layers, side bars, dimensions, labels and an auto-numbered title in one click, with bar spacing checked against ECP 203. |
 | <img src="assets/icons/column.svg" width="40"> | **Column Section** `NEW` | Rectangle, square or circle columns. Type the size and the bars: draws the concrete, the outer tie and inner ties (closed, diamond, octagon or spiral) as real ASD bars with counts and descriptions, dimensions and an auto column mark, checked against ECP 203. |
+| <img src="assets/icons/purge.svg" width="40"> | **Purge Block** `NEW` | Every block in the drawing in one list with a preview. Search, rename, find and replace names, open in the block editor, or purge the unused ones in one click. ASD blocks stay protected and one Undo restores everything. |
 
 ---
 
@@ -57,7 +58,7 @@ flowchart LR
         ASD["AutoCAD Structural<br/>Detailing 2015"]
         subgraph ADDIN["STRUCTURA add-in"]
             TAB["STRUCTURA ribbon tab"]
-            TOOLS["13 tools"]
+            TOOLS["14 tools"]
             UPD["Update checker 🔔"]
             LIC["Activation (one key per PC)"]
         end
@@ -141,9 +142,9 @@ STRUCTURA-ASD/
 
 ```json
 {
-  "version": "1.9.43",
+  "version": "1.9.50",
   "released": "2026-11-14",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.43.zip",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.50.zip",
   "sha256": "…",
   "notes": ["What changed in this version"]
 }
