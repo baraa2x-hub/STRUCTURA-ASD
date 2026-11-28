@@ -146,7 +146,7 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .modes button.on{background:#a78bfa;color:#0b0c10}
 .modes button:hover:not(.on){background:#a78bfa22}
 .mv{display:none}
-.demo[data-mode="join"] .mv-join,.demo[data-mode="split"] .mv-split,.demo[data-mode="extend"] .mv-extend,.demo[data-mode="stretch"] .mv-stretch{display:inline}
+.demo[data-mode="join"] .mv-join,.demo[data-mode="split"] .mv-split,.demo[data-mode="extend"] .mv-extend,.demo[data-mode="stretch"] .mv-stretch,.demo[data-mode="crank"] .mv-crank,.demo[data-mode="sketch"] .mv-sketch{display:inline}
 .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:14px;color:#c9ccd6}
 @keyframes cutDrop{0%,10%{transform:translateY(-120px);opacity:0}30%,100%{transform:none;opacity:1}}
 @keyframes splitL{0%,35%{transform:none}55%,100%{transform:translateX(-14px)}}
@@ -243,6 +243,18 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .lib{background:#0A66C2;border-color:#0A66C2}
 .lib:hover{background:#0a5cb0}
 
+/* bar editor: crank + sketch */
+@keyframes crOld{0%,25%{opacity:1}40%,100%{opacity:0}}
+@keyframes crNew{0%,30%{opacity:0}45%,100%{opacity:1}}
+@keyframes crTxt{0%,45%{opacity:0}60%,100%{opacity:1}}
+@keyframes skDraw{0%{stroke-dashoffset:1}50%,100%{stroke-dashoffset:0}}
+@keyframes skGrip{0%,8%{opacity:0;transform:scale(0)}14%,62%{opacity:1;transform:scale(1)}70%,100%{opacity:0}}
+@keyframes skSketch{0%,60%{opacity:1}72%,100%{opacity:0}}
+@keyframes skBar{0%,62%{opacity:0}74%,100%{opacity:1}}
+.a-crold{animation-name:crOld}.a-crnew{animation-name:crNew}.a-crtxt{animation-name:crTxt}
+.mv-sketch .loop,.mv-crank .loop{animation-duration:4.4s}
+.a-skd{stroke-dasharray:1;animation-name:skDraw}.a-skg{animation-name:skGrip;transform-box:fill-box;transform-origin:center}.a-sks{animation-name:skSketch}.a-skb{animation-name:skBar}
+@media (max-width:600px){.modes button{padding:7px 8px;font-size:11.5px;min-height:32px}.modes{gap:1px;padding:4px}}
 /* purge block demo */
 @keyframes pgOut{0%,30%{opacity:1;transform:none;max-height:44px;margin-bottom:8px}38%{opacity:1;background:#f4526b22;border-color:#f4526b66}50%{opacity:0;transform:translateX(30px);max-height:44px;margin-bottom:8px}58%,90%{opacity:0;max-height:0;margin-bottom:0;padding-top:0;padding-bottom:0;border-width:0}100%{opacity:1;max-height:44px;margin-bottom:8px}}
 @keyframes pgTick{0%,12%{background:transparent}18%,90%{background:#38BDF8}100%{background:transparent}}
@@ -798,7 +810,7 @@ input,textarea{cursor:text}
         <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Join two bars</span><span class="fact">Split at a line</span><span class="fact">Extend to a line</span><span class="fact">Stretch ends</span><span class="fact">Crank</span><span class="fact">Sketch bar</span></div>
       </div>
       <div class="demo" id="barDemo" data-mode="join">
-        <div class="modes" role="tablist" aria-label="Bar Editor tools"><button class="on" data-bm="join">Join</button><button data-bm="split">Split</button><button data-bm="extend">Extend</button><button data-bm="stretch">Stretch</button></div>
+        <div class="modes" role="tablist" aria-label="Bar Editor tools"><button class="on" data-bm="join">Join</button><button data-bm="split">Split</button><button data-bm="extend">Extend</button><button data-bm="stretch">Stretch</button><button data-bm="crank">Crank</button><button data-bm="sketch">Sketch</button></div>
         <svg width="100%" height="100%" viewBox="0 0 560 360" aria-hidden="true"><g stroke="#ffffff0d"><path d="M0 120h560M0 180h560M0 240h560M0 300h560M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360"></path></g>
           <g class="mv mv-join">
             <g class="jl"><path class="jc" d="M70 200h205" stroke-width="6" stroke-linecap="round" fill="none"></path><path class="jc" d="M70 200v-30" stroke-width="6" stroke-linecap="round" fill="none"></path></g>
@@ -820,8 +832,21 @@ input,textarea{cursor:text}
             <g stroke="#c4b5fd" stroke-width="6" stroke-linecap="round"><path class="loop a-body" d="M340 170h90"></path><path class="loop a-body" d="M340 230h90"></path></g>
             <g class="loop a-hook" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"><path d="M340 170v26M340 230v-26"></path></g>
           </g>
+          <g class="mv mv-crank">
+            <path d="M280 110v170" stroke="#f4526b" stroke-width="2" stroke-dasharray="6 5"></path>
+            <path d="M300 200h190" stroke="#8a8f98" stroke-width="6" stroke-linecap="round" opacity=".6"></path>
+            <path class="loop a-crold" d="M70 200h420" stroke="#a78bfa" stroke-width="6" stroke-linecap="round" fill="none"></path>
+            <path class="loop a-crnew" d="M70 200h168l84 -14h168" stroke="#c4b5fd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <g class="loop a-crtxt" font-family="Inter" font-size="13" font-weight="600"><text x="280" y="172" text-anchor="middle" fill="#c4b5fd">slope 1:6 · offset 1Ø</text><text x="395" y="226" fill="#8a8f98" font-size="12" text-anchor="middle">lap bar</text></g>
+          </g>
+          <g class="mv mv-sketch">
+            <path class="loop a-sks a-skd" pathLength="1" d="M110 140V250H330L400 180H470" stroke="#e879f9" stroke-width="2.5" stroke-dasharray="1" fill="none" stroke-linejoin="round"></path>
+            <circle class="loop a-skg" style="animation-delay:0s" cx="110" cy="140" r="5" fill="#0b0c10" stroke="#e879f9" stroke-width="2"></circle><circle class="loop a-skg" style="animation-delay:0.15s" cx="110" cy="250" r="5" fill="#0b0c10" stroke="#e879f9" stroke-width="2"></circle><circle class="loop a-skg" style="animation-delay:0.35s" cx="330" cy="250" r="5" fill="#0b0c10" stroke="#e879f9" stroke-width="2"></circle><circle class="loop a-skg" style="animation-delay:0.5s" cx="400" cy="180" r="5" fill="#0b0c10" stroke="#e879f9" stroke-width="2"></circle><circle class="loop a-skg" style="animation-delay:0.65s" cx="470" cy="180" r="5" fill="#0b0c10" stroke="#e879f9" stroke-width="2"></circle>
+            <path class="loop a-skb" d="M110 140V250H330L400 180H470" stroke="#a78bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <g class="loop a-skg" style="animation-delay:.4s" font-family="JetBrains Mono" font-size="12" fill="#f0abfc"><text x="220" y="272" text-anchor="middle">2200</text></g>
+          </g>
         </svg>
-        <div class="cap"><span class="mv mv-join">Pick two bars: they become one bar.</span><span class="mv mv-split">Pick a bar and a line: it splits in two there.</span><span class="mv mv-extend">Pick bars and a line: they grow to reach it.</span><span class="mv mv-stretch">Window the ends and move them: hooks go with them.</span></div>
+        <div class="cap"><span class="mv mv-join">Pick two bars: they become one bar.</span><span class="mv mv-split">Pick a bar and a line: it splits in two there.</span><span class="mv mv-extend">Pick bars and a line: they grow to reach it.</span><span class="mv mv-stretch">Window the ends and move them: hooks go with them.</span><span class="mv mv-crank">Pick a line and the bars: they crank there, same bar and mark.</span><span class="mv mv-sketch">Click points, pick lines or offset: it becomes a real ASD bar.</span></div>
       </div>
     </div>
 
