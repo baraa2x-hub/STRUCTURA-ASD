@@ -1039,7 +1039,7 @@ input,textarea{cursor:text}
       <div class="phead"><div><div class="pname">Pro · 3 months</div><div class="pfor">Pay once for three months</div></div><span class="pbadge b-val">Save more</span></div>
       <div class="pprice">
         <div class="pbig pnow" aria-live="polite"></div>
-        <div class="pwas ppre"><span class="poff">50% OFF</span><span class="pold"></span></div>
+        <div class="pwas ppre"><span class="poff">33% OFF</span><span class="pold"></span></div>
         <span class="pper"></span>
       </div>
       <div class="pnote"></div>
@@ -1164,9 +1164,9 @@ window.addEventListener('scroll',onS,{passive:true});onS();show();
 
 <script>(function(){
 /* p = Pro card (Monthly / Yearly), q = 3 months card (fixed) */
-var P={p:{m:{now:10,old:20,per:'/ month',note:'<b>$10</b> instead of $20, billed every month'},
-          y:{now:96,old:120,per:'/ year',note:'<b>$8 a month</b>, 20% less than paying monthly'}},
-       q:{m:{now:25,old:30,per:'/ 3 months',note:'<b>$25</b> instead of $30, paid once every 3 months'}}};
+var P={p:{m:{now:5,old:10,per:'/ month',note:'<b>$5</b> instead of $10, billed every month'},
+          y:{now:48,old:60,per:'/ year',note:'<b>$4 a month</b>, 20% less than paying monthly'}},
+       q:{m:{now:10,old:15,per:'/ 3 months',note:'<b>$10</b> instead of $15, paid once every 3 months'}}};
 function roller(el,n){var cols=[];for(var k=0;k<n;k++){var d=document.createElement('span');d.className='pdg';var c=document.createElement('span');c.className='pcol';
   for(var i=0;i<10;i++){var s=document.createElement('span');s.textContent=i;c.appendChild(s)}d.appendChild(c);el.appendChild(d);cols.push(c)}return cols}
 function setNum(cols,val,anim){var s=String(val).padStart(cols.length,'0'),lead=true;
@@ -1209,7 +1209,7 @@ addEventListener('resize',function(){fit(W[i])});if(document.fonts)document.font
 <div class="po-scrim" id="poScrim" hidden>
   <div class="po" role="dialog" aria-modal="true" aria-labelledby="poT">
     <div class="po-h"><b id="poT">Get STRUCTURA Pro</b><button class="po-x" id="poX" type="button" aria-label="Close">✕</button></div>
-    <div class="po-plan"><div><div class="t" id="poPlan">Pro · 1 month</div><div class="s" id="poPrice">$10</div></div><span class="po-chip">Your plan</span></div>
+    <div class="po-plan"><div><div class="t" id="poPlan">Pro · 1 month</div><div class="s" id="poPrice">$5</div></div><span class="po-chip">Your plan</span></div>
     <form id="poS1" style="display:grid;gap:14px" novalidate>
       <div class="po-f"><label for="poName">Your name</label><input id="poName" autocomplete="name" maxlength="80"></div>
       <div class="po-f"><label for="poMail">Gmail</label><input id="poMail" type="email" autocomplete="email" placeholder="name@gmail.com" maxlength="120"><div class="po-hint" style="margin-top:6px">Your Pro setup and activation are sent to this Gmail.</div></div>
@@ -1247,14 +1247,14 @@ addEventListener('resize',function(){fit(W[i])});if(document.fonts)document.font
 (function(){
 var API='https://script.google.com/macros/s/AKfycbxT48Q2pCvqdwzqHpzPIahhcU1mj_1kdkil74G32Vmr1r8j5E7aOOgkM_xurkUK_2nD/exec';
 var $=function(i){return document.getElementById(i)};
-var NAMES={pro1m:'Pro · 1 month',pro3m:'Pro · 3 months',pro1y:'Pro · 1 year'},USD={pro1m:10,pro3m:25,pro1y:96};
+var NAMES={pro1m:'Pro · 1 month',pro3m:'Pro · 3 months',pro1y:'Pro · 1 year'},USD={pro1m:5,pro3m:10,pro1y:48};
 var R=null,plan='pro1m',order=null,gmail='';
 function post(body){return fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),redirect:'follow'}).then(function(r){return r.json()})}
 function fmt(n){return Number(n).toLocaleString('en-US')}
 function yearly(){var b=document.querySelector('#pricing .pseg button.on');return b&&b.dataset.p==='y'}
 function egpLines(){if(!R)return;document.querySelectorAll('#pricing .pcard[data-k]').forEach(function(c){var k=c.dataset.k,id=k==='q'?'pro3m':(yearly()?'pro1y':'pro1m'),e=c.querySelector('.pegp');
   if(R.prices&&R.prices[id]){e.innerHTML='≈ <b>'+fmt(R.prices[id])+' EGP</b> today';e.hidden=false}})}
-fetch(API+'?action=rate',{redirect:'follow'}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){R=d;egpLines()}}).catch(function(){});
+fetch(API+'?action=rate',{redirect:'follow'}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){R=d;if(d.rate){R.prices={};for(var k in USD)R.prices[k]=Math.ceil(USD[k]*d.rate/10)*10}egpLines()}}).catch(function(){});
 document.querySelectorAll('#pricing .pseg button').forEach(function(b){b.addEventListener('click',function(){setTimeout(egpLines,320)})});
 function step(n){['poS1','poS2','poS3'].forEach(function(s,i){$(s).hidden=i!==n})}
 function open(p){plan=p;$('poPlan').textContent=NAMES[p];$('poPrice').textContent='$'+USD[p]+(R&&R.prices?' · ≈ '+fmt(R.prices[p])+' EGP':'');
