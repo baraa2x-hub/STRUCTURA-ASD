@@ -1,11 +1,10 @@
 {
-  "version": "1.9.50",
-  "released": "2026-11-28",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.50.zip",
-  "sha256": "1664e3bad9b59ebe3916db0e3d92bfc1783e950f0c2c962293519a4fec0d5e89",
+  "version": "1.9.59",
+  "released": "2026-11-30",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.59.zip",
+  "sha256": "9d2a28ee99f654b599f0f5deacfb6af1f2ecbfe87a0e3ea0fa98af92c37dd945",
   "notes": [
-    "New tool: Purge Block. See every block with a preview, search, rename, find and replace names, edit, and purge unused blocks in one click. ASD blocks stay protected; one Undo restores all.",
-    "Bar Editor: new Crank and Sketch bar (draw by clicks, picked lines or offset, with Ortho/Polar).",
-    "The STRUCTURA ribbon now shrinks to fit small screens, and the installer shows tools in two columns."
+    "Reward cards: MY CARDS button (Pro), Collection 01 · Palestine, a new card every 2 days, a full album earns 1 free month of Pro",
+    "Smooth card window with music"
   ]
 }
