@@ -3,3 +3,5 @@
 .assetsignore
 wrangler.jsonc
 test
+.nojekyll
+README.md
