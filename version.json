@@ -1,10 +1,11 @@
 {
-  "version": "1.9.59",
-  "released": "2026-11-30",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.59.zip",
-  "sha256": "9d2a28ee99f654b599f0f5deacfb6af1f2ecbfe87a0e3ea0fa98af92c37dd945",
+  "version": "1.9.67",
+  "released": "2026-12-05",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.67.zip",
+  "sha256": "d9ab8734286d8c7707e78d495907a3591ab52122646591aa1694b993c2bbcd67",
   "notes": [
-    "Reward cards: MY CARDS button (Pro), Collection 01 · Palestine, a new card every 2 days, a full album earns 1 free month of Pro",
-    "Smooth card window with music"
+    "New Pro tool: Arc Distribution, a real ASD distribution along any arc (half and full circles)",
+    "What's new window after each update (STRWHATSNEW or About)",
+    "Arc fixes: end bars no longer lie flat, a failed distribution undoes itself"
   ]
 }
