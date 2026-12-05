@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STRUCTURA for ASD · free tools for AutoCAD Structural Detailing 2015</title>
-<meta name="description" content="Fourteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, purge block, viewports and more. Updates itself.">
+<meta name="description" content="Fifteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, purge block, arc distribution, viewports and more. Updates itself.">
 <meta property="og:title" content="STRUCTURA for ASD">
-<meta property="og:description" content="Fourteen tools for AutoCAD Structural Detailing 2015.">
+<meta property="og:description" content="Fifteen tools for AutoCAD Structural Detailing 2015.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b0c10">
 
@@ -113,11 +113,11 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .rtabs span{padding:7px 12px;white-space:nowrap;border-radius:8px 8px 0 0}
 .rtabs .on{background:#1f2129;color:#fff;font-weight:700;letter-spacing:.3px}
 .rrow{display:flex;overflow-x:auto;padding:10px 6px 12px;scrollbar-width:thin;scrollbar-color:#3a3d4a transparent}
-.rbtn{flex:1 0 70px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 3px 10px;border-radius:12px;text-decoration:none;color:#e6e8ef !important;position:relative;transition:background .2s,transform .2s}
+.rbtn{flex:1 0 64px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 2px 10px;border-radius:12px;text-decoration:none;color:#e6e8ef !important;position:relative;transition:background .2s,transform .2s}
 .rbtn:hover{background:#ffffff0d;transform:translateY(-3px)}
 .rbtn .ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 #ffffff40,0 6px 16px var(--g);transition:box-shadow .25s,transform .25s}
 .rbtn:hover .ic{box-shadow:inset 0 1px 0 #ffffff40,0 10px 28px var(--g);transform:scale(1.06)}
-.rbtn .nm{font-size:10px;font-weight:700;letter-spacing:.2px;text-align:center;line-height:1.25;text-transform:uppercase}
+.rbtn .nm{font-size:9.5px;font-weight:700;letter-spacing:0;text-align:center;line-height:1.25;text-transform:uppercase}
 .rbtn .new{position:absolute;top:4px;right:10px;font-size:9.5px;font-weight:800;background:#22C7E0;color:#0b0c10;border-radius:999px;padding:2px 6px}
 .rsep{flex:none;width:1px;background:#ffffff12;margin:10px 2px}
 .rgroups{display:flex;overflow:hidden;border-top:1px solid #ffffff10;margin-top:8px;padding:6px 6px 8px;font-size:11.5px;color:#8a8f98}
@@ -267,6 +267,13 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .pgd .chip{margin-left:auto;font-size:11.5px;border-radius:999px;padding:2px 9px}
 .pgd .msg{animation:pgMsg 7s ease infinite}
 @media (prefers-reduced-motion:reduce){.pgd .row.u,.pgd .row.u .ck,.pgd .msg{animation:none}}
+@keyframes arPick{0%,4%{stroke-dashoffset:100;opacity:1}16%,92%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+@keyframes arLink{0%{opacity:0;transform:scale(.6)}4%,74%{opacity:1;transform:none}82%,100%{opacity:0}}
+@keyframes arLbl{0%,52%{opacity:0}60%,90%{opacity:1}100%{opacity:0}}
+.ard .pick{stroke-dasharray:100;animation:arPick 7s ease infinite}
+.ard .lk{opacity:0;transform-box:fill-box;transform-origin:center;animation:arLink 7s ease infinite}
+.ard .lbl,.ard .dim,.ard .msg{animation:arLbl 7s ease infinite}
+@media (prefers-reduced-motion:reduce){.ard .pick,.ard .lk,.ard .lbl,.ard .dim,.ard .msg{animation:none;opacity:1}}
 /* beam section demo */
 @keyframes bsDraw{0%{stroke-dashoffset:1;opacity:1}14%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
 @keyframes bsStir{0%,14%{stroke-dashoffset:1;opacity:1}30%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
@@ -549,7 +556,7 @@ html,body{overflow-x:clip}
     <div>
       <span class="tag" style="background:#a78bfa22;color:#c4b5fd">v1.9.67 · Free edition: 6 tools</span>
       <h1 class="big heroh" style="font-size:84px;line-height:1.03;letter-spacing:-2.5px;margin:24px 0 22px;font-weight:800">Draw the bar.<br><span class="sw" aria-hidden="true"></span><span class="sr">Split it, join it, splice it, stretch it, print it.</span><br><span style="color:#8a8f98;white-space:nowrap">Skip the <span style="color:#a78bfa">clicks.</span></span></h1>
-      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Fourteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
+      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Fifteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="pill" data-act="goDl">Download for Windows</button><a class="pill2" href="#tour">See the tools</a></div>
     </div>
     <div class="heroart" style="position:relative;height:520px">
@@ -598,7 +605,7 @@ html,body{overflow-x:clip}
   </section>
 
     <section class="w" id="tour" style="padding-top:110px;padding-bottom:30px">
-    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Fourteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
+    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Fifteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
     <p style="color:#9ba0aa;font-size:17px;margin:0 0 30px">This is the STRUCTURA tab you get in ASD. Click a tool to see what it does.</p>
     <div class="ribbon reveal">
       <div class="rtabs"><span>ASD - Reinforcement</span><span>ASD - Structure Elements</span><span>Home</span><span>Insert</span><span>Annotate</span><span>View</span><span>Output</span><span class="on">STRUCTURA</span></div>
@@ -630,6 +637,7 @@ html,body{overflow-x:clip}
         <a class="rbtn" href="#t-col"><span class="new">NEW</span><span class="ic" style="background:#D946EF;--g:#D946EF55"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"></rect><rect x="6.8" y="6.8" width="10.4" height="10.4" rx="1.2" stroke-width="1.2"></rect><g fill="#fff" stroke="none"><circle cx="8.6" cy="8.6" r="1.3"></circle><circle cx="15.4" cy="8.6" r="1.3"></circle><circle cx="8.6" cy="15.4" r="1.3"></circle><circle cx="15.4" cy="15.4" r="1.3"></circle><circle cx="12" cy="8.6" r="1.1"></circle><circle cx="12" cy="15.4" r="1.1"></circle></g></svg></span><span class="nm">Column<br>Section</span></a>
         <span class="rsep"></span>
         <a class="rbtn" href="#t-purge"><span class="new">NEW</span><span class="ic" style="background:#38BDF8;--g:#38BDF855"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#04182A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M6.5 12l1 8.5h9l1-8.5"></path><path d="M10.5 15v3M13.5 15v3"></path><rect x="9" y="2.5" width="6" height="5" rx="1"></rect><path d="M12 7.5v2.5M10.6 8.8 12 10.2l1.4-1.4"></path></svg></span><span class="nm">Purge<br>Block</span></a>
+        <a class="rbtn" href="#t-arc"><span class="new">NEW</span><span class="ic" style="background:#818CF8;--g:#818CF855"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b0c2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a8 8 0 0 1 16 0"></path><path d="M4 19H1.5M20 19h2.5M5.4 13.1 3.5 11.7M8.9 9.5 7.9 7.4M15.1 9.5l1-2.1M18.6 13.1l1.9-1.4M12 8V5.6"></path></svg></span><span class="nm">Arc<br>Distribution</span></a>
         
       </div>
     </div>
@@ -1005,6 +1013,29 @@ html,body{overflow-x:clip}
         <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px"><span class="msg" style="color:#6ee7b7;font-size:13.5px;font-weight:600">4 blocks purged · one Undo</span><span style="background:#38BDF8;color:#04182A;font-weight:700;font-size:13.5px;border-radius:10px;padding:9px 16px">Purge ticked</span></div>
       </div>
     </div>
+
+    <div class="tour reveal" id="t-arc">
+      <div>
+        <span class="tag" style="background:#818CF822;color:#c7d2fe">Arc Distribution · new</span>
+        <h3 style="font-size:46px;line-height:1.06;letter-spacing:-1.4px;margin:18px 0 16px;font-weight:800">Curved walls.<br><span style="color:#8a8f98">Straight <span style="color:#818CF8">answers.</span></span></h3>
+        <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0 0 22px">Pick your own ASD bar or link, pick the arc, and press Distribute. STRUCTURA makes a real ASD distribution along the curve, so ASD's own description counts every bar. Half circles, full circles, and arcs with straight legs all work, and your bar is never rotated or moved.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Real ASD distribution</span><span class="fact">Arc + straight legs</span><span class="fact">One Undo</span></div>
+      </div>
+      <div class="demo ard" style="padding:0;display:flex;flex-direction:column">
+        <div class="mono" style="padding:14px 18px 0;font-size:12px;color:#8a8f98;display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:#818CF8"></span>Command: STRARCDIST · pick the arc</div>
+        <svg viewBox="0 0 480 300" style="width:100%;height:auto;display:block" aria-hidden="true">
+          <path d="M34 262A206 206 0 0 1 446 262" fill="none" stroke="#5b6170" stroke-width="2"/>
+          <path d="M90 262A150 150 0 0 1 390 262" fill="none" stroke="#5b6170" stroke-width="2"/>
+          <path d="M34 262H90M390 262H446" stroke="#5b6170" stroke-width="2"/>
+          <path class="pick" pathLength="100" d="M62 262A178 178 0 0 1 418 262" fill="none" stroke="#818CF8" stroke-width="2" stroke-dasharray="6 5"/>
+          <g fill="none" stroke="#818CF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path class="lk" style="animation-delay:1.40s" d="M74.3 240.6L80.7 247.2L44.8 243.9L52.4 238.6"/><path class="lk" style="animation-delay:1.51s" d="M81.0 210.5L86.1 218.2L51.5 208.4L59.9 204.5"/><path class="lk" style="animation-delay:1.62s" d="M93.2 182.2L96.8 190.7L64.5 174.6L73.5 172.4"/><path class="lk" style="animation-delay:1.73s" d="M110.3 156.6L112.3 165.6L83.6 143.9L92.8 143.3"/><path class="lk" style="animation-delay:1.84s" d="M131.9 134.5L132.2 143.8L108.0 117.2L117.1 118.3"/><path class="lk" style="animation-delay:1.95s" d="M157.2 116.9L155.8 126.0L136.8 95.4L145.6 98.2"/><path class="lk" style="animation-delay:2.06s" d="M185.3 104.1L182.2 112.8L169.2 79.2L177.3 83.6"/><path class="lk" style="animation-delay:2.17s" d="M215.2 96.7L210.6 104.7L204.0 69.3L211.2 75.1"/><path class="lk" style="animation-delay:2.28s" d="M246.0 95.0L240.0 102.0L240.0 66.0L246.0 73.0"/><path class="lk" style="animation-delay:2.39s" d="M276.6 98.9L269.4 104.7L276.0 69.3L280.6 77.3"/><path class="lk" style="animation-delay:2.50s" d="M305.9 108.4L297.8 112.8L310.8 79.2L313.9 87.9"/><path class="lk" style="animation-delay:2.61s" d="M333.0 123.2L324.2 126.0L343.2 95.4L344.6 104.5"/><path class="lk" style="animation-delay:2.72s" d="M356.9 142.6L347.8 143.8L372.0 117.2L371.8 126.4"/><path class="lk" style="animation-delay:2.83s" d="M376.9 166.1L367.7 165.6L396.4 143.9L394.4 152.9"/><path class="lk" style="animation-delay:2.94s" d="M392.2 192.9L383.2 190.7L415.5 174.6L411.9 183.1"/><path class="lk" style="animation-delay:3.05s" d="M402.3 222.1L393.9 218.2L428.5 208.4L423.4 216.0"/><path class="lk" style="animation-delay:3.16s" d="M406.8 252.6L399.3 247.2L435.2 243.9L428.7 250.5"/></g>
+          <g class="dim"><path d="M12 262A228 228 0 0 1 468 262" fill="none" stroke="#8a8f98" stroke-width="1"/><path d="M7 262h10M463 262h10" stroke="#8a8f98"/></g>
+          <g class="lbl"><path d="M310 86L360 44H468" fill="none" stroke="#c7c9d3" stroke-width="1"/><text x="364" y="39" fill="#e6e6ef" font-size="13" font-family="JetBrains Mono,Consolas,monospace">17Ø10@150</text></g>
+        </svg>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px 16px"><span class="msg" style="color:#c7d2fe;font-size:13.5px;font-weight:600">1 ASD distribution · ASD counts 17 bars</span><span style="background:#818CF8;color:#0b0c2a;font-weight:700;font-size:13.5px;border-radius:10px;padding:9px 16px">DISTRIBUTE</span></div>
+      </div>
+    </div>
+
 
   </div>
 
