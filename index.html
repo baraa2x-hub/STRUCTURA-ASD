@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STRUCTURA for ASD · free tools for AutoCAD Structural Detailing 2015</title>
-<meta name="description" content="Fifteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, purge block, arc distribution, viewports and more. Updates itself.">
+<meta name="description" content="Sixteen tools for AutoCAD Structural Detailing 2015: shortcuts, batch PDF, layouts to DWG, bar editor, splice maker, beam and column sections, purge block, arc distribution, annotation, viewports and more. Updates itself.">
 <meta property="og:title" content="STRUCTURA for ASD">
-<meta property="og:description" content="Fifteen tools for AutoCAD Structural Detailing 2015.">
+<meta property="og:description" content="Sixteen tools for AutoCAD Structural Detailing 2015.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b0c10">
 
@@ -113,13 +113,13 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .rtabs span{padding:7px 12px;white-space:nowrap;border-radius:8px 8px 0 0}
 .rtabs .on{background:#1f2129;color:#fff;font-weight:700;letter-spacing:.3px}
 .rrow{display:flex;overflow-x:auto;padding:10px 6px 12px;scrollbar-width:thin;scrollbar-color:#3a3d4a transparent}
-.rbtn{flex:1 0 64px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 2px 10px;border-radius:12px;text-decoration:none;color:#e6e8ef !important;position:relative;transition:background .2s,transform .2s}
+.rbtn{flex:1 0 60px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 1px 10px;border-radius:12px;text-decoration:none;color:#e6e8ef !important;position:relative;transition:background .2s,transform .2s}
 .rbtn:hover{background:#ffffff0d;transform:translateY(-3px)}
 .rbtn .ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 #ffffff40,0 6px 16px var(--g);transition:box-shadow .25s,transform .25s}
 .rbtn:hover .ic{box-shadow:inset 0 1px 0 #ffffff40,0 10px 28px var(--g);transform:scale(1.06)}
 .rbtn .nm{font-size:9.5px;font-weight:700;letter-spacing:0;text-align:center;line-height:1.25;text-transform:uppercase}
 .rbtn .new{position:absolute;top:4px;right:10px;font-size:9.5px;font-weight:800;background:#22C7E0;color:#0b0c10;border-radius:999px;padding:2px 6px}
-.rsep{flex:none;width:1px;background:#ffffff12;margin:10px 2px}
+.rsep{flex:none;width:1px;background:#ffffff12;margin:10px 1px}
 .rgroups{display:flex;overflow:hidden;border-top:1px solid #ffffff10;margin-top:8px;padding:6px 6px 8px;font-size:11.5px;color:#8a8f98}
 .rgroups span{flex:none;width:113px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lic{flex:none;align-self:center;margin:0 14px 0 10px;display:flex;align-items:center;gap:10px;background:#0b0c10;border:1px solid #ffffff14;border-radius:999px;padding:8px 18px 8px 8px;font-weight:700;font-size:14px;white-space:nowrap}
@@ -274,6 +274,15 @@ a{color:#c4b5fd}a:hover{color:#fff}
 .ard .lk{opacity:0;transform-box:fill-box;transform-origin:center;animation:arLink 7s ease infinite}
 .ard .lbl,.ard .dim,.ard .msg{animation:arLbl 7s ease infinite}
 @media (prefers-reduced-motion:reduce){.ard .pick,.ard .lk,.ard .lbl,.ard .dim,.ard .msg{animation:none;opacity:1}}
+@keyframes anG{0%,6%{opacity:0;transform:translateY(-6px)}12%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes anC{0%,4%{background:#ffffff08;color:#c9ccd6}6%,30%{background:#2DD4BF26;color:#fff}34%,100%{background:#ffffff08;color:#c9ccd6}}
+@keyframes anCur{0%{transform:translate(70px,28px)}10%{transform:translate(310px,28px)}36%{transform:translate(120px,120px)}46%,60%{transform:translate(120px,120px)}70%,100%{transform:translate(240px,196px)}}
+.and .cat{border-radius:8px;padding:7px 9px;background:#ffffff08;color:#c9ccd6}
+.and .c1,.and .c2,.and .c3{animation:anC 9s ease infinite}.and .c1{animation-delay:3s}.and .c3{animation-delay:6s}
+.and .g1,.and .g2,.and .g3{opacity:0;animation:anG 9s ease infinite}.and .g2{animation-delay:3s}.and .g3{animation-delay:6s}
+.and .cur{animation:anCur 9s ease-in-out infinite}
+@media (max-width:600px){.and{grid-template-columns:1fr !important}.and>div:first-child{flex-direction:row !important;flex-wrap:wrap;border-right:0 !important;border-bottom:1px solid #ffffff10}}
+@media (prefers-reduced-motion:reduce){.and .cat,.and .g1,.and .g2,.and .g3,.and .cur{animation:none;opacity:1}}
 /* beam section demo */
 @keyframes bsDraw{0%{stroke-dashoffset:1;opacity:1}14%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
 @keyframes bsStir{0%,14%{stroke-dashoffset:1;opacity:1}30%{stroke-dashoffset:0}88%{opacity:1;stroke-dashoffset:0}96%,100%{opacity:0;stroke-dashoffset:0}}
@@ -556,7 +565,7 @@ html,body{overflow-x:clip}
     <div>
       <span class="tag" style="background:#a78bfa22;color:#c4b5fd">v1.9.70 · Free edition: 7 tools</span>
       <h1 class="big heroh" style="font-size:84px;line-height:1.03;letter-spacing:-2.5px;margin:24px 0 22px;font-weight:800">Draw the bar.<br><span class="sw" aria-hidden="true"></span><span class="sr">Split it, join it, splice it, stretch it, print it.</span><br><span style="color:#8a8f98;white-space:nowrap">Skip the <span style="color:#a78bfa">clicks.</span></span></h1>
-      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Fifteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
+      <p style="font-size:18px;line-height:1.6;color:#9ba0aa;max-width:470px;margin:0 0 34px">Sixteen tools that live on one ribbon tab in AutoCAD Structural Detailing 2015. Shortcuts, printing, export, bar editing.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="pill" data-act="goDl">Download for Windows</button><a class="pill2" href="#tour">See the tools</a></div>
     </div>
     <div class="heroart" style="position:relative;height:520px">
@@ -605,7 +614,7 @@ html,body{overflow-x:clip}
   </section>
 
     <section class="w" id="tour" style="padding-top:110px;padding-bottom:30px">
-    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Fifteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
+    <h2 class="reveal" style="font-size:60px;line-height:1.05;letter-spacing:-2px;margin:0 0 16px;font-weight:800">Sixteen tools.<br><span style="color:#8a8f98">One <span style="color:#a78bfa">tab.</span></span></h2>
     <p style="color:#9ba0aa;font-size:17px;margin:0 0 30px">This is the STRUCTURA tab you get in ASD. Click a tool to see what it does.</p>
     <div class="ribbon reveal">
       <div class="rtabs"><span>ASD - Reinforcement</span><span>ASD - Structure Elements</span><span>Home</span><span>Insert</span><span>Annotate</span><span>View</span><span>Output</span><span class="on">STRUCTURA</span></div>
@@ -638,6 +647,7 @@ html,body{overflow-x:clip}
         <span class="rsep"></span>
         <a class="rbtn" href="#t-purge"><span class="new">NEW</span><span class="ic" style="background:#38BDF8;--g:#38BDF855"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#04182A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M6.5 12l1 8.5h9l1-8.5"></path><path d="M10.5 15v3M13.5 15v3"></path><rect x="9" y="2.5" width="6" height="5" rx="1"></rect><path d="M12 7.5v2.5M10.6 8.8 12 10.2l1.4-1.4"></path></svg></span><span class="nm">Purge<br>Block</span></a>
         <a class="rbtn" href="#t-arc"><span class="new">NEW</span><span class="ic" style="background:#818CF8;--g:#818CF855"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b0c2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a8 8 0 0 1 16 0"></path><path d="M4 19H1.5M20 19h2.5M5.4 13.1 3.5 11.7M8.9 9.5 7.9 7.4M15.1 9.5l1-2.1M18.6 13.1l1.9-1.4M12 8V5.6"></path></svg></span><span class="nm">Arc<br>Distribution</span></a>
+        <a class="rbtn" href="#t-anno"><span class="new">NEW</span><span class="ic" style="background:linear-gradient(135deg,#2DD4BF,#7C3AED);--g:#2DD4BF55"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4.5"></circle><path d="M12 11.5V22M8.5 22h7"></path></svg></span><span class="nm">Annota-<br>tion</span></a>
         
       </div>
     </div>
@@ -1035,6 +1045,42 @@ html,body{overflow-x:clip}
         <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px 16px"><span class="msg" style="color:#c7d2fe;font-size:13.5px;font-weight:600">1 ASD distribution · ASD counts 17 bars</span><span style="background:#818CF8;color:#0b0c2a;font-weight:700;font-size:13.5px;border-radius:10px;padding:9px 16px">DISTRIBUTE</span></div>
       </div>
     </div>
+
+    <div class="tour rev reveal" id="t-anno">
+      <div>
+        <span class="tag" style="background:#2DD4BF22;color:#99f6e4">Annotation · new · free</span>
+        <h3 style="font-size:46px;line-height:1.06;letter-spacing:-1.4px;margin:18px 0 16px;font-weight:800">Grids, sections, levels.<br><span style="color:#8a8f98">Right size, <span style="background:linear-gradient(90deg,#2DD4BF,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent">every scale.</span></span></h3>
+        <p style="color:#9ba0aa;font-size:17px;line-height:1.6;margin:0 0 22px">Pick a block from the side menu: section mark, grid bubble, level, view title or label. Choose the scale, type the number or level and watch the live preview, then insert it in the drawing at the right size. Free for everyone.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="fact">Live preview</span><span class="fact">1:1 to 1:1000</span><span class="fact">Free + Pro</span></div>
+      </div>
+      <div class="demo and" style="padding:0;display:grid;grid-template-columns:118px minmax(0,1fr)">
+        <div style="border-right:1px solid #ffffff10;padding:14px 10px;display:flex;flex-direction:column;gap:6px;font-size:12.5px">
+          <span style="font-size:10.5px;color:#8a8f98;letter-spacing:.6px;margin:0 0 4px 6px">BLOCKS</span>
+          <span class="cat c1">Sections</span><span class="cat c2">Grids</span><span class="cat c3">Levels</span><span class="cat">Views</span><span class="cat">Labels</span>
+          <span style="margin-top:auto;font-size:11.5px;color:#2DD4BF;background:#2DD4BF1a;border-radius:8px;padding:6px 8px;text-align:center" class="mono">Scale 1:100</span>
+        </div>
+        <svg viewBox="0 0 360 300" style="width:100%;height:auto;display:block" aria-hidden="true">
+          <g stroke="#3a3f4b" stroke-width="1"><path d="M40 60H330M40 150H330M40 240H330"/></g>
+          <path d="M70 40V280M190 40V280M310 40V280" stroke="#5b6170" stroke-width="1.4" stroke-dasharray="10 4 2 4"/>
+          <g class="g1">
+            <circle cx="70" cy="28" r="15" fill="#0d0e14" stroke="#2DD4BF" stroke-width="2"/><text x="70" y="33" text-anchor="middle" fill="#e6e6ef" font-size="14" font-family="JetBrains Mono,Consolas,monospace">1</text>
+            <circle cx="190" cy="28" r="15" fill="#0d0e14" stroke="#2DD4BF" stroke-width="2"/><text x="190" y="33" text-anchor="middle" fill="#e6e6ef" font-size="14" font-family="JetBrains Mono,Consolas,monospace">2</text>
+            <circle cx="310" cy="28" r="15" fill="#0d0e14" stroke="#2DD4BF" stroke-width="2"/><text x="310" y="33" text-anchor="middle" fill="#e6e6ef" font-size="14" font-family="JetBrains Mono,Consolas,monospace">3</text>
+          </g>
+          <g class="g2">
+            <circle cx="120" cy="120" r="17" fill="#0d0e14" stroke="#a78bfa" stroke-width="2"/><path d="M103 120h34" stroke="#a78bfa" stroke-width="1.5"/>
+            <text x="120" y="116" text-anchor="middle" fill="#e6e6ef" font-size="12" font-family="JetBrains Mono,Consolas,monospace">A</text><text x="120" y="132" text-anchor="middle" fill="#9ba0aa" font-size="8" font-family="JetBrains Mono,Consolas,monospace">S-01</text>
+            <path d="M137 112l12 8-12 8z" fill="#a78bfa"/><path d="M120 137V196h10" fill="none" stroke="#a78bfa" stroke-width="2"/>
+          </g>
+          <g class="g3">
+            <path d="M226 196H330" stroke="#e6e6ef" stroke-width="1.5"/><path d="M240 196l-8-11h16z" fill="#a78bfa"/>
+            <text x="254" y="190" fill="#e6e6ef" font-size="12" font-family="JetBrains Mono,Consolas,monospace">+3.20</text><path d="M226 206H290" stroke="#8a8f98" stroke-width="1"/>
+          </g>
+          <g class="cur" fill="none" stroke="#fff" stroke-width="1.2"><path d="M-14 0H14M0 -14V14"/><rect x="-4" y="-4" width="8" height="8"/></g>
+        </svg>
+      </div>
+    </div>
+
 
 
   </div>

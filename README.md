@@ -23,7 +23,7 @@
 
 **STRUCTURA** is a free add-in for **Autodesk AutoCAD Structural Detailing 2015 (ASD)**, the program structural engineers use for reinforcement shop drawings and bar bending schedules.
 
-ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. STRUCTURA adds **one ribbon tab with fifteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
+ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. STRUCTURA adds **one ribbon tab with sixteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
 
 <p align="center"><img src="assets/ribbon.svg" alt="The STRUCTURA ribbon tab inside ASD" width="100%"></p>
 
@@ -48,6 +48,7 @@ ASD has not been updated since 2015, and many everyday jobs in it still take doz
 | <img src="assets/icons/column.svg" width="40"> | **Column Section** `NEW` | Rectangle, square or circle columns. Type the size and the bars: draws the concrete, the outer tie and inner ties (closed, diamond, octagon or spiral) as real ASD bars with counts and descriptions, dimensions and an auto column mark, checked against ECP 203. |
 | <img src="assets/icons/purge.svg" width="40"> | **Purge Block** `NEW` | Every block in the drawing in one list with a preview. Search, rename, find and replace names, open in the block editor, or purge the unused ones in one click. ASD blocks stay protected and one Undo restores everything. |
 | <img src="assets/icons/arc.svg" width="40"> | **Arc Distribution** `NEW` | Pick your ASD bar and an arc: STRUCTURA makes a real ASD distribution along the curve, so ASD's own description counts every bar. Half and full circles, arcs with straight legs, one Undo. |
+| <img src="assets/icons/anno.svg" width="40"> | **Annotation** `NEW` | Section marks, grid bubbles, levels, view titles and labels from a side menu, with a live preview, inserted at the right size for any scale from 1:1 to 1:1000. Free. |
 
 ---
 
@@ -59,7 +60,7 @@ flowchart LR
         ASD["AutoCAD Structural<br/>Detailing 2015"]
         subgraph ADDIN["STRUCTURA add-in"]
             TAB["STRUCTURA ribbon tab"]
-            TOOLS["15 tools"]
+            TOOLS["16 tools"]
             UPD["Update checker 🔔"]
             LIC["Activation (one key per PC)"]
         end
