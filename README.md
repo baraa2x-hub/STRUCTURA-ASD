@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://baraa2x-hub.github.io/STRUCTURA-ASD/"><img src="assets/banner.svg" alt="STRUCTURA for ASD: draw the bar, skip the clicks" width="100%"></a>
+  <a href="https://structura-asd.structura-tools.workers.dev/"><img src="assets/banner.svg" alt="STRUCTURA for ASD: draw the bar, skip the clicks" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://baraa2x-hub.github.io/STRUCTURA-ASD/"><b>🌐 Website</b></a> ·
-  <a href="https://baraa2x-hub.github.io/STRUCTURA-ASD/#get"><b>⬇️ Download</b></a> ·
+  <a href="https://structura-asd.structura-tools.workers.dev/"><b>🌐 Website</b></a> ·
+  <a href="https://structura-asd.structura-tools.workers.dev/#get"><b>⬇️ Download</b></a> ·
   <a href="#-the-tools"><b>🧰 Tools</b></a> ·
   <a href="#-how-updates-work"><b>🔔 Updates</b></a> ·
   <a href="https://www.linkedin.com/in/al-baraa-mohummed-826a96205"><b>in LinkedIn</b></a>
@@ -112,7 +112,7 @@ Your shortcuts, saved views, settings and activation are kept on every update.
 
 ## ⬇️ Install
 
-1. Download the latest Setup from the **[website](https://baraa2x-hub.github.io/STRUCTURA-ASD/#get)** (or from [`downloads/`](downloads/)).
+1. Download the latest Setup from the **[website](https://structura-asd.structura-tools.workers.dev/#get)** (or from [`downloads/`](downloads/)).
 2. Unzip it and run **`STRUCTURA-ASD-Setup.exe`**. No admin rights needed.
    - Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. The setup is not code-signed yet.
 3. Pick the tools you want and press **Install**.
