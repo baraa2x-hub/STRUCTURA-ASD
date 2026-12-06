@@ -143,9 +143,9 @@ STRUCTURA-ASD/
 
 ```json
 {
-  "version": "1.9.67",
+  "version": "1.9.70",
   "released": "2026-11-14",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.67.zip",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.70.zip",
   "sha256": "…",
   "notes": ["What changed in this version"]
 }

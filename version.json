@@ -1,11 +1,11 @@
 {
-  "version": "1.9.67",
-  "released": "2026-12-05",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.67.zip",
-  "sha256": "d9ab8734286d8c7707e78d495907a3591ab52122646591aa1694b993c2bbcd67",
+  "version": "1.9.70",
+  "released": "2026-12-07",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.70.zip",
+  "sha256": "c274a3e8f71f7766d210752e4666a77048ab391254557164bba5b4a3a61e53c5",
   "notes": [
-    "New Pro tool: Arc Distribution, a real ASD distribution along any arc (half and full circles)",
-    "What's new window after each update (STRWHATSNEW or About)",
-    "Arc fixes: end bars no longer lie flat, a failed distribution undoes itself"
+    "New tool: Annotation (section, grid, level and view-title blocks with a live preview)",
+    "Annotation window in Aurora colours, red Close on hover",
+    "What's new: new Got it button"
   ]
 }
