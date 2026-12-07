@@ -1,11 +1,10 @@
 {
-  "version": "1.9.70",
+  "version": "1.9.71",
   "released": "2026-12-07",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.70.zip",
-  "sha256": "c274a3e8f71f7766d210752e4666a77048ab391254557164bba5b4a3a61e53c5",
+  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
+  "sha256": "4b65778161fe985690ec90be732a71080667cf659b09b98d9602eb44fb47e2c7",
   "notes": [
-    "New tool: Annotation (section, grid, level and view-title blocks with a live preview)",
-    "Annotation window in Aurora colours, red Close on hover",
-    "What's new: new Got it button"
+    "What's new: smaller rounded Got it button, new section mark in the Annotation art",
+    "Website links now open the new STRUCTURA website"
   ]
 }
