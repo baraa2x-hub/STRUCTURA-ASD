@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rasekh-asd.rasekh-asd.workers.dev/"><img src="assets/banner.svg" alt="Rasekh for ASD: draw the bar, skip the clicks" width="100%"></a>
+  <a href="https://rasekh-asd.rasekh-tools.workers.dev/"><img src="assets/banner.svg" alt="Rasekh for ASD: draw the bar, skip the clicks" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://rasekh-asd.rasekh-asd.workers.dev/"><b>🌐 Website</b></a> ·
-  <a href="https://rasekh-asd.rasekh-asd.workers.dev/#get"><b>⬇️ Download</b></a> ·
+  <a href="https://rasekh-asd.rasekh-tools.workers.dev/"><b>🌐 Website</b></a> ·
+  <a href="https://rasekh-asd.rasekh-tools.workers.dev/#get"><b>⬇️ Download</b></a> ·
   <a href="#-the-tools"><b>🧰 Tools</b></a> ·
   <a href="#-how-updates-work"><b>🔔 Updates</b></a> ·
   <a href="https://www.linkedin.com/in/al-baraa-mohummed-826a96205"><b>in LinkedIn</b></a>
@@ -113,7 +113,7 @@ Your shortcuts, saved views, settings and activation are kept on every update.
 
 ## ⬇️ Install
 
-1. Download the latest Setup from the **[website](https://rasekh-asd.rasekh-asd.workers.dev/#get)** (or from [`downloads/`](downloads/)).
+1. Download the latest Setup from the **[website](https://rasekh-asd.rasekh-tools.workers.dev/#get)** (or from [`downloads/`](downloads/)).
 2. Unzip it and run **`STRUCTURA-ASD-Setup.exe`**. No admin rights needed.
    - Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. The setup is not code-signed yet.
 3. Pick the tools you want and press **Install**.
@@ -147,7 +147,7 @@ STRUCTURA-ASD/
 {
   "version": "1.9.71",
   "released": "2026-11-14",
-  "download": "https://rasekh-asd.rasekh-asd.workers.dev/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
+  "download": "https://rasekh-asd.rasekh-tools.workers.dev/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
   "sha256": "…",
   "notes": ["What changed in this version"]
 }
