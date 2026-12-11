@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://structura-asd.structura-tools.workers.dev/"><img src="assets/banner.svg" alt="STRUCTURA for ASD: draw the bar, skip the clicks" width="100%"></a>
+  <a href="https://structura-asd.structura-tools.workers.dev/"><img src="assets/banner.svg" alt="Rasekh for ASD: draw the bar, skip the clicks" width="100%"></a>
 </p>
 
 <p align="center">
@@ -19,13 +19,13 @@
 
 ---
 
-## What is STRUCTURA?
+## What is Rasekh?
 
-**STRUCTURA** is a free add-in for **Autodesk AutoCAD Structural Detailing 2015 (ASD)**, the program structural engineers use for reinforcement shop drawings and bar bending schedules.
+**Rasekh** (راسخ, formerly STRUCTURA) is a free add-in for **Autodesk AutoCAD Structural Detailing 2015 (ASD)**, the program structural engineers use for reinforcement shop drawings and bar bending schedules.
 
-ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. STRUCTURA adds **one ribbon tab with sixteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
+ASD has not been updated since 2015, and many everyday jobs in it still take dozens of clicks. Rasekh adds **one ribbon tab with sixteen tools** that turn those jobs into one or two clicks. Every tool was built by a working structural engineer to replace a step he kept repeating on real projects.
 
-<p align="center"><img src="assets/ribbon.svg" alt="The STRUCTURA ribbon tab inside ASD" width="100%"></p>
+<p align="center"><img src="assets/ribbon.svg" alt="The RASEKH ribbon tab inside ASD" width="100%"></p>
 
 ---
 
@@ -47,7 +47,7 @@ ASD has not been updated since 2015, and many everyday jobs in it still take doz
 | <img src="assets/icons/beam.svg" width="40"> | **Beam Section** `NEW` | Type the beam (Rect, L or T with slab) and its steel. Draws the concrete, real ASD stirrups, donut bars in layers, side bars, dimensions, labels and an auto-numbered title in one click, with bar spacing checked against ECP 203. |
 | <img src="assets/icons/column.svg" width="40"> | **Column Section** `NEW` | Rectangle, square or circle columns. Type the size and the bars: draws the concrete, the outer tie and inner ties (closed, diamond, octagon or spiral) as real ASD bars with counts and descriptions, dimensions and an auto column mark, checked against ECP 203. |
 | <img src="assets/icons/purge.svg" width="40"> | **Purge Block** `NEW` | Every block in the drawing in one list with a preview. Search, rename, find and replace names, open in the block editor, or purge the unused ones in one click. ASD blocks stay protected and one Undo restores everything. |
-| <img src="assets/icons/arc.svg" width="40"> | **Arc Distribution** `NEW` | Pick your ASD bar and an arc: STRUCTURA makes a real ASD distribution along the curve, so ASD's own description counts every bar. Half and full circles, arcs with straight legs, one Undo. |
+| <img src="assets/icons/arc.svg" width="40"> | **Arc Distribution** `NEW` | Pick your ASD bar and an arc: Rasekh makes a real ASD distribution along the curve, so ASD's own description counts every bar. Half and full circles, arcs with straight legs, one Undo. |
 | <img src="assets/icons/anno.svg" width="40"> | **Annotation** `NEW` | Section marks, grid bubbles, levels, view titles and labels from a side menu, with a live preview, inserted at the right size for any scale from 1:1 to 1:1000. Free. |
 
 ---
@@ -58,8 +58,8 @@ ASD has not been updated since 2015, and many everyday jobs in it still take doz
 flowchart LR
     subgraph PC["Your Windows PC"]
         ASD["AutoCAD Structural<br/>Detailing 2015"]
-        subgraph ADDIN["STRUCTURA add-in"]
-            TAB["STRUCTURA ribbon tab"]
+        subgraph ADDIN["Rasekh add-in"]
+            TAB["RASEKH ribbon tab"]
             TOOLS["16 tools"]
             UPD["Update checker 🔔"]
             LIC["Activation (one key per PC)"]
@@ -86,12 +86,12 @@ flowchart LR
 
 ## 🔔 How updates work
 
-You install STRUCTURA once. After that, new versions find you.
+You install Rasekh once. After that, new versions find you.
 
 ```mermaid
 sequenceDiagram
     autonumber
-    participant A as ASD + STRUCTURA
+    participant A as ASD + Rasekh
     participant W as Website (this repo)
     A->>W: Read version.json (30 s after start, then every 30 min)
     W-->>A: Latest version, notes, download link, SHA-256
@@ -101,7 +101,7 @@ sequenceDiagram
         A->>A: Check the SHA-256 fingerprint
         Note over A: Keep working. Install waits for ASD to close.
         A->>A: You close ASD → Setup installs silently
-        A->>A: "STRUCTURA updated to vX" ✓
+        A->>A: "Rasekh updated to vX" ✓
     else Already up to date
         A->>A: "You're up to date"
     end
@@ -117,7 +117,7 @@ Your shortcuts, saved views, settings and activation are kept on every update.
 2. Unzip it and run **`STRUCTURA-ASD-Setup.exe`**. No admin rights needed.
    - Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. The setup is not code-signed yet.
 3. Pick the tools you want and press **Install**.
-4. Open ASD 2015. The **STRUCTURA** tab is on the ribbon.
+4. Open ASD 2015. The **RASEKH** tab is on the ribbon.
 5. Activate once with your key (ask the author on LinkedIn).
 
 **Requirements:** Windows 10 or 11 · AutoCAD Structural Detailing 2015 (64-bit) · .NET Framework 4.8.
@@ -136,7 +136,8 @@ STRUCTURA-ASD/
 ├── version.json    → latest version, read by the add-in's update check
 ├── downloads/      → the last ten Setup .zip files
 ├── assets/         → images used in this README
-└── favicon.svg     → the STRUCTURA "S" mark
+├── favicon.svg     → old STRUCTURA "S" mark (kept for now)
+└── rasekh-favicon.svg, favicon.ico, icon-*.png, site.webmanifest → Rasekh icons
 ```
 
 <details>
@@ -163,7 +164,7 @@ Made by **Eng. Al-Baraa Mohummed**, a structural engineer who draws reinforcemen
 
 <a href="https://www.linkedin.com/in/al-baraa-mohummed-826a96205"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Al--Baraa%20Mohummed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
-If STRUCTURA saves you time, a ⭐ on this repository helps other engineers find it.
+If Rasekh saves you time, a ⭐ on this repository helps other engineers find it.
 
 ---
 
