@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://baraa2x-hub.github.io/STRUCTURA-ASD/"><img alt="Latest version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fbaraa2x-hub.github.io%2FSTRUCTURA-ASD%2Fversion.json&query=%24.version&label=latest&color=a78bfa&style=for-the-badge"></a>
+  <a href="https://rasekh-asd.rasekh-tools.workers.dev/"><img alt="Latest version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frasekh-asd.rasekh-tools.workers.dev%2Fversion.json&query=%24.version&label=latest&color=a78bfa&style=for-the-badge"></a>
   <img alt="AutoCAD Structural Detailing 2015" src="https://img.shields.io/badge/ASD-2015%20·%2064--bit-1f2129?style=for-the-badge">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2B7FFF?style=for-the-badge">
   <img alt="Free for personal use" src="https://img.shields.io/badge/price-free-34d399?style=for-the-badge">
@@ -131,8 +131,8 @@ To uninstall, use **Windows Settings → Apps**, or the uninstaller next to the 
 This repository holds the **public website and the release files only**. The add-in's source code is kept private.
 
 ```text
-STRUCTURA-ASD/
-├── index.html      → the website (served by GitHub Pages)
+RASEKH-ASD/
+├── index.html      → the website (served by Cloudflare and GitHub Pages)
 ├── version.json    → latest version, read by the add-in's update check
 ├── downloads/      → the last ten Setup .zip files
 ├── assets/         → images used in this README
