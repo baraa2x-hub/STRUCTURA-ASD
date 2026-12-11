@@ -1,10 +1,10 @@
 {
   "version": "1.9.71",
   "released": "2026-12-07",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
+  "download": "https://rasekh-asd.rasekh-asd.workers.dev/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
   "sha256": "4b65778161fe985690ec90be732a71080667cf659b09b98d9602eb44fb47e2c7",
   "notes": [
     "What's new: smaller rounded Got it button, new section mark in the Annotation art",
-    "Website links now open the new STRUCTURA website"
+    "Website links now open the new Rasekh website"
   ]
 }

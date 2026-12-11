@@ -147,7 +147,7 @@ STRUCTURA-ASD/
 {
   "version": "1.9.71",
   "released": "2026-11-14",
-  "download": "https://baraa2x-hub.github.io/STRUCTURA-ASD/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
+  "download": "https://rasekh-asd.rasekh-asd.workers.dev/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
   "sha256": "…",
   "notes": ["What changed in this version"]
 }
