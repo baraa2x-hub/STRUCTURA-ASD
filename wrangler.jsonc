@@ -1,6 +1,6 @@
 {
   // Cloudflare Workers static site for the STRUCTURA website (same files GitHub Pages serves).
-  "name": "structura-asd",
+  "name": "rasekh-asd",
   "compatibility_date": "2025-09-01",
   "assets": {
     "directory": "./",
