@@ -1,10 +1,11 @@
 {
-  "version": "1.9.71",
-  "released": "2026-12-07",
-  "download": "https://rasekh-asd.rasekh-tools.workers.dev/downloads/STRUCTURA-ASD-Pro-Setup-v1.9.71.zip",
-  "sha256": "4b65778161fe985690ec90be732a71080667cf659b09b98d9602eb44fb47e2c7",
+  "version": "1.9.80",
+  "released": "2026-12-11",
+  "download": "https://rasekh-asd.rasekh-tools.workers.dev/downloads/Rasekh-ASD-Pro-Setup-v1.9.80.zip",
+  "sha256": "bba1260757db59be277acf73dace5e6f573da252a55da8b8915f95027147a0d9",
   "notes": [
-    "What's new: smaller rounded Got it button, new section mark in the Annotation art",
-    "Website links now open the new Rasekh website"
+    "STRUCTURA is now Rasekh: new logo, RASEKH ribbon, About animation, Setup and uninstaller",
+    "My plan receipt gets a red approved stamp (Pro, active plan)",
+    "Website links open the new site; Star on GitHub opens RASEKH-ASD"
   ]
 }
